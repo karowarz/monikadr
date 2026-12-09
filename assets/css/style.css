@@ -948,6 +948,7 @@ fieldset.field .field__label { padding: 0; margin-bottom: 12px; }
 
   /* Testimonials */
   .quotes__inner { padding: 56px 20px; gap: 22px; }
+  .quotes__track { transition-duration: 0.6s; }
   .quote { gap: 18px; padding: 0 4px; align-items: stretch; }
   .quote__text { font-size: 26px; }
   .quote__who { font-size: 11px; }

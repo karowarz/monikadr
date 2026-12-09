@@ -12,6 +12,11 @@
   const viewportRenders = [];
 
   const pad = (n) => (n < 10 ? '0' + n : '' + n);
+  /* Older Safari only has the deprecated addListener on media query lists. */
+  const onQueryChange = (query, handler) => {
+    if (query.addEventListener) query.addEventListener('change', handler);
+    else query.addListener(handler);
+  };
   /* True unless the element (or an ancestor) is display: none. */
   const isRendered = (el) => el.getClientRects().length > 0;
 
@@ -70,7 +75,7 @@
     });
 
     /* The overlay only exists for the narrow header. */
-    wideHeaderQuery.addEventListener('change', (event) => {
+    onQueryChange(wideHeaderQuery, (event) => {
       if (event.matches) close(false);
     });
   }
