@@ -1,0 +1,468 @@
+<!DOCTYPE html>
+<html lang="pl">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Monikadr – fotografia portretowa · [MIASTO] i okolice</title>
+  <meta name="description" content="Jestem Monika. Fotografuję ludzi naturalnie – w miękkim świetle, bez sztywnych póz i bez pośpiechu. Sesje portretowe, dla par i rodzin – [MIASTO] i okolice.">
+  <meta name="theme-color" content="#F7F2EB">
+
+  <!-- Podgląd w mediach społecznościowych. Serwisy wymagają pełnych adresów,
+       dlatego og:url i og:image są jedynymi adresami bezwzględnymi na stronie
+       (po zmianie domeny trzeba je poprawić). Obrazek to placeholder 1200 × 630. -->
+  <meta property="og:type" content="website">
+  <meta property="og:locale" content="pl_PL">
+  <meta property="og:site_name" content="Monikadr">
+  <meta property="og:title" content="Monikadr – fotografia portretowa · [MIASTO] i okolice">
+  <meta property="og:description" content="Każdy ma swój najlepszy kadr. Naturalne sesje portretowe, dla par i rodzin – w miękkim świetle, bez sztywnych póz i bez pośpiechu.">
+  <meta property="og:url" content="https://karowarz.github.io/monikadr/">
+  <meta property="og:image" content="https://karowarz.github.io/monikadr/assets/img/og-placeholder.png">
+  <meta property="og:image:width" content="1200">
+  <meta property="og:image:height" content="630">
+  <meta property="og:image:alt" content="Monikadr – fotografia portretowa">
+  <meta name="twitter:card" content="summary_large_image">
+
+  <link rel="icon" type="image/svg+xml" href="assets/img/favicon.svg">
+  <link rel="preload" href="assets/fonts/bodoni-moda-latin.woff2" as="font" type="font/woff2" crossorigin>
+  <link rel="preload" href="assets/fonts/jost-latin.woff2" as="font" type="font/woff2" crossorigin>
+  <link rel="stylesheet" href="assets/css/style.css">
+</head>
+<body>
+
+<!-- NAGŁÓWEK: logo pośrodku (desktop) / logo + menu (mobile) -->
+<header class="site-header">
+  <div class="site-header__inner">
+    <nav class="site-nav site-nav--left" aria-label="Nawigacja – lewa">
+      <a href="#portfolio" class="nav-link">Portfolio</a>
+      <a href="#o-mnie" class="nav-link">O mnie</a>
+      <a href="#oferta" class="nav-link">Oferta</a>
+    </nav>
+    <a href="#start" class="site-header__logo" aria-label="Monikadr – strona główna"><img src="assets/img/logo.svg" alt="Monikadr" width="600" height="135"></a>
+    <nav class="site-nav site-nav--right" aria-label="Nawigacja – prawa">
+      <a href="#opinie" class="nav-link">Opinie</a>
+      <a href="#kontakt" class="nav-link">Kontakt</a>
+      <a href="#kontakt" class="btn btn--outline btn--sm">Zarezerwuj</a>
+    </nav>
+    <button type="button" class="icon-btn menu-toggle" aria-label="Otwórz menu" aria-expanded="false" aria-controls="menu" data-menu-open>
+      <svg width="26" height="26" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.3" stroke-linecap="round" aria-hidden="true"><path d="M3 8h18M7 16h14"></path></svg>
+    </button>
+  </div>
+</header>
+
+<!-- MENU (nakładka, tylko mobile) -->
+<div id="menu" class="menu" role="dialog" aria-modal="true" aria-label="Menu" hidden>
+  <div class="menu__bar">
+    <img src="assets/img/logo.svg" alt="Monikadr" width="600" height="135">
+    <button type="button" class="icon-btn" aria-label="Zamknij menu" data-menu-close>
+      <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.3" stroke-linecap="round" aria-hidden="true"><path d="M6 6l12 12M18 6L6 18"></path></svg>
+    </button>
+  </div>
+  <nav class="menu__nav" aria-label="Menu główne">
+    <a href="#portfolio" class="menu__link" data-menu-link><span class="menu__num">01</span><span class="menu__label">Portfolio</span></a>
+    <a href="#o-mnie" class="menu__link" data-menu-link><span class="menu__num">02</span><span class="menu__label">O mnie</span></a>
+    <a href="#oferta" class="menu__link" data-menu-link><span class="menu__num">03</span><span class="menu__label">Oferta</span></a>
+    <a href="#opinie" class="menu__link" data-menu-link><span class="menu__num">04</span><span class="menu__label">Opinie</span></a>
+    <a href="#kontakt" class="menu__link" data-menu-link><span class="menu__num">05</span><span class="menu__label">Kontakt</span></a>
+  </nav>
+  <div class="menu__foot">
+    <a href="#kontakt" class="menu__cta" data-menu-link>Zarezerwuj sesję</a>
+    <a href="https://instagram.com/monikadr__" class="menu__ig">Instagram @monikadr__</a>
+  </div>
+</div>
+
+<main>
+
+<!-- HERO + SLIDER -->
+<section id="start" class="hero">
+  <div class="hero__inner">
+    <div class="hero__intro">
+      <p class="eyebrow hero__eyebrow">Fotografia portretowa<span class="hero__eyebrow-sep"> · </span><span class="hero__eyebrow-place">[MIASTO] i okolice</span></p>
+      <h1 class="hero__title">Każdy ma swój najlepszy <em>kadr</em></h1>
+      <p class="hero__lead">Jestem Monika. Fotografuję ludzi naturalnie – w miękkim świetle, bez sztywnych póz i bez pośpiechu.</p>
+      <div class="hero__actions">
+        <a href="#kontakt" class="btn btn--primary btn--lg">Zarezerwuj sesję</a>
+        <a href="#portfolio" class="link-caps hero__more">Zobacz portfolio</a>
+      </div>
+    </div>
+
+    <div class="hero-carousel" role="region" aria-roledescription="karuzela" aria-label="Wybrane zdjęcia" data-hero>
+      <div class="hero-carousel__stage">
+        <div class="hero-carousel__viewport">
+          <div class="hero-carousel__track" data-hero-track>
+            <!-- ZDJĘCIA: żeby wstawić zdjęcie, zamień linię <span class="photo__label" …> na
+                 <img src="assets/img/NAZWA.jpg" alt="Opis zdjęcia"> (jedna linia na zdjęcie). -->
+            <div class="hero-slide photo photo--piasek is-active" role="group" aria-roledescription="slajd" aria-label="1 z 6" data-caption="Portret w plenerze" data-caption-wide="Portret w plenerze, [MIASTO]">
+              <span class="photo__label" role="img" aria-label="Miejsce na zdjęcie: portret w plenerze">[Zdjęcie <span class="only-wide">3:2</span><span class="only-narrow">4:5</span> – portret w plenerze]</span>
+            </div>
+            <div class="hero-slide photo photo--bez" role="group" aria-roledescription="slajd" aria-label="2 z 6" data-caption="Para o zachodzie słońca">
+              <span class="photo__label" role="img" aria-label="Miejsce na zdjęcie: para o zachodzie słońca">[Zdjęcie <span class="only-wide">3:2</span><span class="only-narrow">4:5</span> – para o zachodzie<span class="only-wide"> słońca</span>]</span>
+            </div>
+            <div class="hero-slide photo photo--linia" role="group" aria-roledescription="slajd" aria-label="3 z 6" data-caption="Rodzina w domu">
+              <span class="photo__label" role="img" aria-label="Miejsce na zdjęcie: rodzina w domu">[Zdjęcie <span class="only-wide">3:2</span><span class="only-narrow">4:5</span> – rodzina w domu]</span>
+            </div>
+            <div class="hero-slide photo photo--piasek" role="group" aria-roledescription="slajd" aria-label="4 z 6" data-caption="Portret przy oknie">
+              <span class="photo__label" role="img" aria-label="Miejsce na zdjęcie: portret przy oknie">[Zdjęcie <span class="only-wide">3:2</span><span class="only-narrow">4:5</span> – <span class="only-wide">portret </span>przy oknie]</span>
+            </div>
+            <div class="hero-slide photo photo--bez" role="group" aria-roledescription="slajd" aria-label="5 z 6" data-caption="Złota godzina">
+              <span class="photo__label" role="img" aria-label="Miejsce na zdjęcie: złota godzina">[Zdjęcie <span class="only-wide">3:2</span><span class="only-narrow">4:5</span> – złota godzina]</span>
+            </div>
+            <div class="hero-slide photo photo--linia only-wide" role="group" aria-roledescription="slajd" aria-label="6 z 6" data-caption="Detal">
+              <span class="photo__label" role="img" aria-label="Miejsce na zdjęcie: detal – dłonie">[Zdjęcie 3:2 – detal: dłonie]</span>
+            </div>
+          </div>
+        </div>
+        <span class="corner corner--tl" aria-hidden="true"></span>
+        <span class="corner corner--br" aria-hidden="true"></span>
+      </div>
+      <div class="hero-controls">
+        <p class="hero-controls__caption"><span class="only-wide">Kadr <span data-hero-num>01</span> — </span><span data-hero-caption><span class="only-wide">Portret w plenerze, [MIASTO]</span><span class="only-narrow">Portret w plenerze</span></span></p>
+        <div class="hero-controls__progress" aria-hidden="true"><span data-hero-progress></span></div>
+        <div class="hero-controls__nav">
+          <span class="hero-controls__count" aria-live="polite" data-hero-count><span class="only-wide">01 / 06</span><span class="only-narrow">01 / 05</span></span>
+          <div class="hero-controls__arrows">
+            <button type="button" class="arrow" aria-label="Poprzednie zdjęcie" data-hero-prev><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.4" aria-hidden="true"><path d="M15 5l-7 7 7 7"></path></svg></button>
+            <button type="button" class="arrow" aria-label="Następne zdjęcie" data-hero-next><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.4" aria-hidden="true"><path d="M9 5l7 7-7 7"></path></svg></button>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- WARTOŚCI -->
+<section class="values" aria-label="Jak pracuję">
+  <ul class="values__list">
+    <li class="values__item">
+      <span class="values__title">Naturalnie</span>
+      <span class="values__text">bez sztywnych póz<span class="only-wide"> – ruch, gest, śmiech</span></span>
+    </li>
+    <li class="values__item">
+      <span class="values__title">Spokojnie</span>
+      <span class="values__text">czas na rozgrzewkę<span class="only-wide"> i kilka podejść</span></span>
+    </li>
+    <li class="values__item">
+      <span class="values__title">Starannie</span>
+      <span class="values__text">galeria <span class="only-wide">online </span>w [14] dni</span>
+    </li>
+  </ul>
+</section>
+
+<!-- PORTFOLIO: SLIDER SESJI -->
+<section id="portfolio" class="portfolio">
+  <div class="portfolio__inner">
+    <div class="portfolio__head">
+      <div class="section-title">
+        <p class="eyebrow">01 — Portfolio</p>
+        <h2 class="h2">Wybrane <em>sesje</em></h2>
+      </div>
+      <div class="filters" role="group" aria-label="Filtruj sesje">
+        <button type="button" class="filters__btn" aria-pressed="true" data-filter="all">Wszystkie</button>
+        <button type="button" class="filters__btn" aria-pressed="false" data-filter="portret">Portrety</button>
+        <button type="button" class="filters__btn" aria-pressed="false" data-filter="para">Pary</button>
+        <button type="button" class="filters__btn" aria-pressed="false" data-filter="rodzina">Rodziny</button>
+      </div>
+    </div>
+    <div class="portfolio__viewport" role="region" aria-roledescription="karuzela" aria-label="Sesje">
+      <div class="portfolio__track" data-portfolio-track>
+        <!-- ZDJĘCIA: zamień linię <span class="photo__label" …> na <img src="assets/img/NAZWA.jpg" alt="Opis zdjęcia">.
+             Kategoria sesji (filtry) to atrybut data-cat: portret / para / rodzina. -->
+        <figure class="card" role="group" aria-roledescription="slajd" aria-label="Portret w plenerze" data-cat="portret">
+          <div class="card__media"><div class="card__photo photo photo--piasek">
+            <span class="photo__label" role="img" aria-label="Miejsce na zdjęcie: Portret w plenerze">[4:5 – Portret w plenerze]</span>
+          </div></div>
+          <figcaption class="card__caption"><span class="card__title">Portret w plenerze</span><span class="card__meta">Portret · [MIASTO]</span></figcaption>
+        </figure>
+        <figure class="card" role="group" aria-roledescription="slajd" aria-label="Spacer we dwoje" data-cat="para">
+          <div class="card__media"><div class="card__photo photo photo--bez">
+            <span class="photo__label" role="img" aria-label="Miejsce na zdjęcie: Spacer we dwoje">[4:5 – Spacer we dwoje]</span>
+          </div></div>
+          <figcaption class="card__caption"><span class="card__title">Spacer we dwoje</span><span class="card__meta">Para · [MIASTO]</span></figcaption>
+        </figure>
+        <figure class="card" role="group" aria-roledescription="slajd" aria-label="Niedziela w domu" data-cat="rodzina">
+          <div class="card__media"><div class="card__photo photo photo--linia">
+            <span class="photo__label" role="img" aria-label="Miejsce na zdjęcie: Niedziela w domu">[4:5 – Niedziela w domu]</span>
+          </div></div>
+          <figcaption class="card__caption"><span class="card__title">Niedziela w domu</span><span class="card__meta">Rodzina · [MIASTO]</span></figcaption>
+        </figure>
+        <figure class="card" role="group" aria-roledescription="slajd" aria-label="Przy oknie" data-cat="portret">
+          <div class="card__media"><div class="card__photo photo photo--bez">
+            <span class="photo__label" role="img" aria-label="Miejsce na zdjęcie: Przy oknie">[4:5 – Przy oknie]</span>
+          </div></div>
+          <figcaption class="card__caption"><span class="card__title">Przy oknie</span><span class="card__meta">Portret · studio domowe</span></figcaption>
+        </figure>
+        <figure class="card" role="group" aria-roledescription="slajd" aria-label="Złota godzina" data-cat="para">
+          <div class="card__media"><div class="card__photo photo photo--piasek">
+            <span class="photo__label" role="img" aria-label="Miejsce na zdjęcie: Złota godzina">[4:5 – Złota godzina]</span>
+          </div></div>
+          <figcaption class="card__caption"><span class="card__title">Złota godzina</span><span class="card__meta">Para · plener</span></figcaption>
+        </figure>
+        <figure class="card" role="group" aria-roledescription="slajd" aria-label="Z psem na łące" data-cat="rodzina">
+          <div class="card__media"><div class="card__photo photo photo--bez">
+            <span class="photo__label" role="img" aria-label="Miejsce na zdjęcie: Z psem na łące">[4:5 – Z psem na łące]</span>
+          </div></div>
+          <figcaption class="card__caption"><span class="card__title">Z psem na łące</span><span class="card__meta">Rodzina · plener</span></figcaption>
+        </figure>
+        <figure class="card only-wide" role="group" aria-roledescription="slajd" aria-label="Portret biznesowy" data-cat="portret">
+          <div class="card__media"><div class="card__photo photo photo--linia">
+            <span class="photo__label" role="img" aria-label="Miejsce na zdjęcie: Portret biznesowy">[4:5 – Portret biznesowy]</span>
+          </div></div>
+          <figcaption class="card__caption"><span class="card__title">Portret biznesowy</span><span class="card__meta">Portret · miasto</span></figcaption>
+        </figure>
+      </div>
+    </div>
+    <div class="portfolio__foot">
+      <a href="https://instagram.com/monikadr__" class="link-caps only-wide">Więcej na Instagramie</a>
+      <span class="portfolio__count" aria-live="polite" data-portfolio-count><span class="only-wide">01 / 05</span><span class="only-narrow">01 / 06</span></span>
+      <div class="portfolio__arrows">
+        <button type="button" class="arrow" aria-label="Poprzednie sesje" data-portfolio-prev><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.4" aria-hidden="true"><path d="M15 5l-7 7 7 7"></path></svg></button>
+        <button type="button" class="arrow" aria-label="Następne sesje" data-portfolio-next><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.4" aria-hidden="true"><path d="M9 5l7 7-7 7"></path></svg></button>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- O MNIE -->
+<section id="o-mnie" class="about">
+  <div class="about__inner">
+    <figure class="about__figure">
+      <div class="about__frame">
+        <span class="corner corner--tl" aria-hidden="true"></span>
+        <span class="corner corner--br" aria-hidden="true"></span>
+        <div class="about__photo photo photo--piasek">
+          <span class="photo__label" role="img" aria-label="Miejsce na zdjęcie: portret Moniki z aparatem">[Portret Moniki z aparatem, 4:5]</span>
+        </div>
+      </div>
+    </figure>
+    <div class="about__text">
+      <p class="eyebrow">02 — O mnie</p>
+      <h2 class="h2">Cześć, jestem <em>Monika</em></h2>
+      <p class="about__p">Fotografią zajmuję się od [X] lat. Najbardziej lubię momenty pomiędzy pozami – śmiech, spojrzenie, gest, którego nikt nie zaplanował.<span class="only-wide"> To z nich powstają zdjęcia, do których chce się wracać.</span></p>
+      <p class="about__p">[Dwa, trzy zdania o sobie<span class="only-wide">: skąd jesteś, co Cię inspiruje, dlaczego fotografujesz ludzi</span>.]</p>
+      <p class="about__sign">— Monika</p>
+    </div>
+  </div>
+</section>
+
+<!-- OFERTA -->
+<section id="oferta" class="offer">
+  <div class="offer__inner">
+    <div class="offer__head">
+      <p class="eyebrow">03 — Oferta</p>
+      <h2 class="h2">Sesje, które <em>pasują</em> do Ciebie</h2>
+      <p class="offer__intro"><span class="only-wide">Ceny są orientacyjne – każdą sesję możemy dopasować. Szczegóły ustalimy w krótkiej rozmowie.</span><span class="only-narrow">Ceny orientacyjne – przesuń, aby zobaczyć wszystkie pakiety.</span></p>
+    </div>
+    <div class="packages">
+      <article class="package">
+        <span class="package__num">i.</span>
+        <h3 class="package__title">Mini sesja</h3>
+        <p class="package__price">od <span class="package__amount">[CENA] zł</span></p>
+        <ul class="package__list">
+          <li>[30] minut zdjęć</li>
+          <li>[10] zdjęć w <span class="only-wide">pełnej </span>obróbce</li>
+          <li>Jedna lokalizacja</li>
+          <li>Galeria online</li>
+        </ul>
+        <a href="#kontakt" class="btn btn--outline btn--md package__cta">Wybieram</a>
+      </article>
+      <article class="package package--featured">
+        <div class="package__top">
+          <span class="package__num">ii.</span>
+          <span class="package__badge">Najczęściej wybierana</span>
+        </div>
+        <h3 class="package__title">Sesja portretowa</h3>
+        <p class="package__price">od <span class="package__amount">[CENA] zł</span></p>
+        <ul class="package__list">
+          <li>[60] minut zdjęć</li>
+          <li>[25] zdjęć w <span class="only-wide">pełnej </span>obróbce</li>
+          <li>Pomoc w wyborze miejsca<span class="only-wide"> i stylizacji</span></li>
+          <li>Galeria online</li>
+        </ul>
+        <a href="#kontakt" class="btn btn--primary btn--md package__cta">Wybieram</a>
+      </article>
+      <article class="package">
+        <span class="package__num">iii.</span>
+        <h3 class="package__title">Para lub rodzina</h3>
+        <p class="package__price">od <span class="package__amount">[CENA] zł</span></p>
+        <ul class="package__list">
+          <li>[90] minut zdjęć</li>
+          <li>[40] zdjęć w <span class="only-wide">pełnej </span>obróbce</li>
+          <li>Do [4] osób (+ zwierzak)</li>
+          <li>Galeria online</li>
+        </ul>
+        <a href="#kontakt" class="btn btn--outline btn--md package__cta">Wybieram</a>
+      </article>
+    </div>
+    <ol class="steps">
+      <li class="step"><span class="step__num" aria-hidden="true">01</span><span class="step__title only-wide">Napisz do mnie</span><span class="step__desc only-wide">Jakiej sesji szukasz i kiedy.</span><span class="step__line only-narrow"><strong>Napisz</strong> – jakiej sesji szukasz i kiedy.</span></li>
+      <li class="step"><span class="step__num" aria-hidden="true">02</span><span class="step__title only-wide">Ustalamy szczegóły</span><span class="step__desc only-wide">Miejsce, pora dnia, stylizacja.</span><span class="step__line only-narrow"><strong>Ustalamy</strong> – miejsce, porę dnia, stylizację.</span></li>
+      <li class="step"><span class="step__num" aria-hidden="true">03</span><span class="step__title only-wide">Sesja</span><span class="step__desc only-wide">Bez pośpiechu, z podpowiedziami.</span><span class="step__line only-narrow"><strong>Sesja</strong> – bez pośpiechu, z podpowiedziami.</span></li>
+      <li class="step"><span class="step__num" aria-hidden="true">04</span><span class="step__title only-wide">Galeria online</span><span class="step__desc only-wide">Gotowe zdjęcia w ciągu [14] dni.</span><span class="step__line only-narrow"><strong>Galeria</strong> – gotowe zdjęcia w [14] dni.</span></li>
+    </ol>
+  </div>
+</section>
+
+<!-- OPINIE: SLIDER -->
+<section id="opinie" class="quotes">
+  <div class="quotes__inner">
+    <p class="eyebrow">04 — Opinie</p>
+    <div class="quotes__viewport" role="region" aria-roledescription="karuzela" aria-label="Opinie klientów">
+      <div class="quotes__track" data-quotes-track>
+        <figure class="quote" role="group" aria-roledescription="slajd" aria-label="Opinia 1 z 3">
+          <blockquote class="quote__text">„[Tu wstaw prawdziwą opinię klientki – <span class="only-wide">najlepiej </span>o emocjach i atmosferze sesji.]”</blockquote>
+          <figcaption class="quote__who">[Imię] · [rodzaj sesji]</figcaption>
+        </figure>
+        <figure class="quote" role="group" aria-roledescription="slajd" aria-label="Opinia 2 z 3">
+          <blockquote class="quote__text">„[Druga opinia – np. od pary albo rodziny.]”</blockquote>
+          <figcaption class="quote__who">[Imię i imię] · [rodzaj sesji]</figcaption>
+        </figure>
+        <figure class="quote" role="group" aria-roledescription="slajd" aria-label="Opinia 3 z 3">
+          <blockquote class="quote__text">„[Trzecia opinia – krótka<span class="only-wide">, jedno zdanie też wystarczy</span>.]”</blockquote>
+          <figcaption class="quote__who">[Imię] · [rodzaj sesji]</figcaption>
+        </figure>
+      </div>
+    </div>
+    <div class="quotes__controls">
+      <button type="button" class="arrow arrow--sm" aria-label="Poprzednia opinia" data-quotes-prev><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.4" aria-hidden="true"><path d="M15 5l-7 7 7 7"></path></svg></button>
+      <div class="quotes__dots">
+        <button type="button" class="dot is-active" aria-label="Pokaż opinię 1" aria-current="true" data-quotes-dot><span></span></button>
+        <button type="button" class="dot" aria-label="Pokaż opinię 2" data-quotes-dot><span></span></button>
+        <button type="button" class="dot" aria-label="Pokaż opinię 3" data-quotes-dot><span></span></button>
+      </div>
+      <button type="button" class="arrow arrow--sm" aria-label="Następna opinia" data-quotes-next><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.4" aria-hidden="true"><path d="M9 5l7 7-7 7"></path></svg></button>
+    </div>
+  </div>
+</section>
+
+<!-- INSTAGRAM -->
+<section class="insta" aria-label="Instagram">
+  <div class="insta__inner">
+    <div class="insta__head">
+      <h2 class="insta__title">Na <span class="only-wide">bieżąco na </span><em>Instagramie</em></h2>
+      <a href="https://instagram.com/monikadr__" class="link-caps insta__handle">@monikadr__</a>
+    </div>
+    <div class="insta__grid">
+      <!-- ZDJĘCIA: zamień linię <span class="photo__label" …> na <img src="assets/img/NAZWA.jpg" alt="Opis zdjęcia">. -->
+      <div class="insta__tile photo">
+        <span class="photo__label" role="img" aria-label="Miejsce na post z Instagrama"></span>
+      </div>
+      <div class="insta__tile photo">
+        <span class="photo__label" role="img" aria-label="Miejsce na post z Instagrama"></span>
+      </div>
+      <div class="insta__tile photo">
+        <span class="photo__label" role="img" aria-label="Miejsce na post z Instagrama"></span>
+      </div>
+      <div class="insta__tile photo">
+        <span class="photo__label" role="img" aria-label="Miejsce na post z Instagrama"></span>
+      </div>
+      <div class="insta__tile photo">
+        <span class="photo__label" role="img" aria-label="Miejsce na post z Instagrama"></span>
+      </div>
+      <div class="insta__tile photo">
+        <span class="photo__label" role="img" aria-label="Miejsce na post z Instagrama"></span>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- FAQ -->
+<section id="faq" class="faq">
+  <div class="faq__inner">
+    <div class="faq__head">
+      <p class="eyebrow">05 — Pytania</p>
+      <h2 class="h2 faq__title">Zanim <em>napiszesz</em></h2>
+    </div>
+    <div class="faq__list">
+      <details class="faq__item" open>
+        <summary class="faq__q"><span>Co ubrać na sesję?</span><span class="faq__plus" aria-hidden="true">+</span></summary>
+        <p class="faq__a"><span class="only-wide">Najlepiej gładkie</span><span class="only-narrow">Gładkie</span> tkaniny w stonowanych kolorach<span class="only-wide"> – beże, biele, zgaszone zielenie</span>. Przed sesją wyślę Ci krótki poradnik.</p>
+      </details>
+      <details class="faq__item">
+        <summary class="faq__q"><span>Co jeśli <span class="only-wide">w dniu sesji </span>pada?</span><span class="faq__plus" aria-hidden="true">+</span></summary>
+        <p class="faq__a">Przełożymy sesję<span class="only-wide"> na inny termin</span>. [Potwierdź zasady<span class="only-wide"> zmiany terminu</span>.]</p>
+      </details>
+      <details class="faq__item">
+        <summary class="faq__q"><span>Kiedy dostanę zdjęcia?</span><span class="faq__plus" aria-hidden="true">+</span></summary>
+        <p class="faq__a"><span class="only-wide">Galeria online jest gotowa w ciągu [14] dni od sesji.</span><span class="only-narrow">W ciągu [14] dni od sesji.</span></p>
+      </details>
+      <details class="faq__item only-wide">
+        <summary class="faq__q"><span>Jak zarezerwować termin?</span><span class="faq__plus" aria-hidden="true">+</span></summary>
+        <p class="faq__a">Napisz przez formularz albo na Instagramie. Termin potwierdzam [mailowo / po wpłacie zadatku].</p>
+      </details>
+    </div>
+  </div>
+</section>
+
+<!-- KONTAKT -->
+<section id="kontakt" class="contact">
+  <div class="contact__inner">
+    <div class="contact__info">
+      <p class="eyebrow">06 — Kontakt</p>
+      <h2 class="h2">Porozmawiajmy o <em>Twojej</em> sesji</h2>
+      <p class="contact__lead"><span class="only-wide">Napisz kilka słów o tym, czego szukasz. </span>Odpowiadam zwykle w ciągu [24 godzin].</p>
+      <div class="contact__links">
+        <!-- E-MAIL: adres z tego linku jest też używany przez formularz (wysyłka przez program pocztowy). -->
+        <a href="mailto:[twój e-mail]" class="contact__link" data-contact-email>[twój e-mail]</a>
+        <a href="https://instagram.com/monikadr__" class="contact__link">@monikadr__</a>
+        <span class="contact__place only-wide">[MIASTO] i okolice</span>
+      </div>
+    </div>
+    <form class="form" aria-label="Formularz kontaktowy" action="mailto:[twój e-mail]" method="post" enctype="text/plain" data-contact-form>
+      <div class="field">
+        <label for="c-imie" class="field__label">Imię</label>
+        <input id="c-imie" name="imie" type="text" class="field__input" placeholder="Twoje imię" autocomplete="given-name" required aria-describedby="c-imie-blad">
+        <p id="c-imie-blad" class="field__error" hidden></p>
+      </div>
+      <div class="field">
+        <label for="c-email" class="field__label">E-mail</label>
+        <input id="c-email" name="email" type="email" class="field__input" placeholder="adres@email.pl" autocomplete="email" required aria-describedby="c-email-blad">
+        <p id="c-email-blad" class="field__error" hidden></p>
+      </div>
+      <fieldset class="field field--wide">
+        <legend class="field__label">Rodzaj sesji</legend>
+        <div class="pills">
+          <label class="pill"><input type="radio" name="rodzaj" value="Mini sesja"><span>Mini<span class="only-wide"> sesja</span></span></label>
+          <label class="pill"><input type="radio" name="rodzaj" value="Sesja portretowa"><span><span class="only-wide">Sesja portretowa</span><span class="only-narrow">Portret</span></span></label>
+          <label class="pill"><input type="radio" name="rodzaj" value="Para lub rodzina"><span><span class="only-wide">Para lub rodzina</span><span class="only-narrow">Para / rodzina</span></span></label>
+        </div>
+      </fieldset>
+      <div class="field field--wide">
+        <label for="c-wiad" class="field__label">Wiadomość</label>
+        <textarea id="c-wiad" name="wiadomosc" rows="3" class="field__input field__input--area" placeholder="Dla kogo sesja, gdzie i kiedy?" data-placeholder-narrow="Dla kogo, gdzie i kiedy?" required aria-describedby="c-wiad-blad"></textarea>
+        <p id="c-wiad-blad" class="field__error" hidden></p>
+      </div>
+      <div class="form__bottom">
+        <div class="form__consent">
+          <label class="consent"><input type="checkbox" id="c-zgoda" name="zgoda" value="tak" required aria-describedby="c-zgoda-blad"><span>Zgadzam się na przetwarzanie danych w celu odpowiedzi<span class="only-wide"> na wiadomość</span>.<span class="only-wide"> <a href="polityka-prywatnosci.html">Polityka prywatności</a></span></span></label>
+          <p id="c-zgoda-blad" class="field__error" hidden></p>
+        </div>
+        <button type="submit" class="btn btn--primary btn--lg form__submit">Wyślij zapytanie</button>
+      </div>
+      <p class="form__status" role="status" aria-live="polite" data-form-status hidden></p>
+    </form>
+  </div>
+</section>
+
+</main>
+
+<!-- STOPKA (jasna) -->
+<footer class="site-footer">
+  <div class="site-footer__inner">
+    <img class="site-footer__logo" src="assets/img/logo-fotografia.svg" alt="Monikadr fotografia" width="600" height="195">
+    <nav class="site-footer__nav" aria-label="Stopka">
+      <a href="#portfolio" class="nav-link">Portfolio</a>
+      <a href="#o-mnie" class="nav-link only-wide">O mnie</a>
+      <a href="#oferta" class="nav-link">Oferta</a>
+      <a href="#kontakt" class="nav-link">Kontakt</a>
+      <a href="https://instagram.com/monikadr__" class="nav-link only-wide">Instagram</a>
+    </nav>
+    <div class="site-footer__bottom">
+      <span>© 2026 Monikadr<span class="only-wide"> · fotografia portretowa</span></span>
+      <a href="polityka-prywatnosci.html">Polityka prywatności</a>
+    </div>
+  </div>
+</footer>
+
+<script src="assets/js/config.js"></script>
+<script src="assets/js/main.js"></script>
+</body>
+</html>
