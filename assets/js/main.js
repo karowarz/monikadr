@@ -12,11 +12,6 @@
   const viewportRenders = [];
 
   const pad = (n) => (n < 10 ? '0' + n : '' + n);
-  /* Older Safari only has the deprecated addListener on media query lists. */
-  const onQueryChange = (query, handler) => {
-    if (query.addEventListener) query.addEventListener('change', handler);
-    else query.addListener(handler);
-  };
   /* True unless the element (or an ancestor) is display: none. */
   const isRendered = (el) => el.getClientRects().length > 0;
 
@@ -75,7 +70,7 @@
     });
 
     /* The overlay only exists for the narrow header. */
-    onQueryChange(wideHeaderQuery, (event) => {
+    wideHeaderQuery.addEventListener('change', (event) => {
       if (event.matches) close(false);
     });
   }
@@ -230,12 +225,11 @@
     const form = document.querySelector('[data-contact-form]');
     if (!form) return;
     const status = form.querySelector('[data-form-status]');
-    const submit = form.querySelector('[type="submit"]');
     const name = form.elements.namedItem('imie');
     const email = form.elements.namedItem('email');
     const message = form.elements.namedItem('wiadomosc');
     const consent = form.elements.namedItem('zgoda');
-    if (!status || !submit || !name || !email || !message || !consent) return;
+    if (!status || !name || !email || !message || !consent) return;
 
     /* The narrow design uses a shorter textarea hint. */
     const widePlaceholder = message.getAttribute('placeholder') || '';
@@ -287,7 +281,7 @@
       return checked ? checked.value : '';
     }
 
-    /* No endpoint configured: hand the message over to the visitor's mail app. */
+    /* The site has no backend: hand the message over to the visitor's mail app. */
     function openMailApp() {
       const address = contactAddress();
       const lines = ['Imię: ' + name.value.trim(), 'E-mail: ' + email.value.trim()];
@@ -299,23 +293,6 @@
         '&body=' + encodeURIComponent(lines.join('\r\n'));
       setStatus('Otwieram program pocztowy z gotową wiadomością – wystarczy ją wysłać. ' +
         'Jeśli nic się nie otworzyło, napisz na adres ' + address + '.');
-    }
-
-    function sendToEndpoint(endpoint) {
-      submit.disabled = true;
-      setStatus('Wysyłam wiadomość…');
-      fetch(endpoint, { method: 'POST', headers: { Accept: 'application/json' }, body: new FormData(form) })
-        .then((response) => {
-          if (!response.ok) throw new Error('HTTP ' + response.status);
-          form.reset();
-          setStatus('Dziękuję! Wiadomość została wysłana.');
-        })
-        .catch(() => {
-          setStatus('Nie udało się wysłać wiadomości. Spróbuj ponownie albo napisz na adres ' + contactAddress() + '.');
-        })
-        .then(() => {
-          submit.disabled = false;
-        });
     }
 
     checks.forEach(([field, check]) => {
@@ -334,9 +311,7 @@
         invalid[0][0].focus();
         return;
       }
-      const endpoint = typeof window.FORM_ENDPOINT === 'string' ? window.FORM_ENDPOINT.trim() : '';
-      if (endpoint) sendToEndpoint(endpoint);
-      else openMailApp();
+      openMailApp();
     });
   }
 

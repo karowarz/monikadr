@@ -21,7 +21,6 @@ i otwórz <http://localhost:8000/>. Dowolny inny serwer plików statycznych też
 | `index.html` | cała strona główna – wszystkie teksty i miejsca na zdjęcia |
 | `polityka-prywatnosci.html` | strona polityki prywatności (placeholder) |
 | `assets/css/style.css` | wygląd; układ mobilny zaczyna się poniżej 768 px |
-| `assets/js/config.js` | ustawienie formularza (`FORM_ENDPOINT`) |
 | `assets/js/main.js` | menu, slidery, filtry portfolio, formularz |
 | `assets/img/` | logo, favicon, obrazek do podglądu w social mediach, zdjęcia |
 | `assets/fonts/` | fonty Bodoni Moda i Jost z licencją (`LICENSE.txt`) |
@@ -34,7 +33,7 @@ użyć „znajdź i zamień” w edytorze.
 | Placeholder | Co wpisać | Gdzie |
 | --- | --- | --- |
 | `[MIASTO]` | miasto | `index.html` (tytuł i opis strony, hero, portfolio, kontakt) |
-| `[twój e-mail]` | adres e-mail | `index.html` (sekcja „Kontakt”: link i atrybut `action` formularza), `polityka-prywatnosci.html` |
+| `[twój e-mail]` | adres e-mail | `index.html` (link w sekcji „Kontakt”), `polityka-prywatnosci.html` |
 | `[CENA]` | ceny pakietów | `index.html`, sekcja „Oferta” |
 | `[30]`, `[60]`, `[90]`, `[10]`, `[25]`, `[40]`, `[4]` | czas sesji, liczba zdjęć i osób w pakietach | `index.html`, sekcja „Oferta” |
 | `[14]` | liczba dni do oddania galerii | `index.html` (wartości, oferta, FAQ) |
@@ -96,19 +95,9 @@ po której działają filtry, ustawia atrybut `data-cat` (`portret`, `para`, `ro
 
 ## Formularz kontaktowy
 
-Strona nie ma serwera, więc formularz działa na dwa sposoby:
-
-1. **Domyślnie** (`FORM_ENDPOINT` puste) – po kliknięciu „Wyślij zapytanie” otwiera
-   się program pocztowy odwiedzającego z gotową wiadomością na adres z sekcji
-   „Kontakt”. Wystarczy więc uzupełnić `[twój e-mail]`.
-2. **Przez zewnętrzną usługę** – załóż konto w usłudze do formularzy (np. Formspree,
-   Getform, Basin) i wpisz otrzymany adres w `assets/js/config.js`:
-
-   ```js
-   var FORM_ENDPOINT = 'https://adres-z-uslugi';
-   ```
-
-   Od tej chwili wiadomości są wysyłane bez opuszczania strony.
+Strona nie ma serwera, więc po kliknięciu „Wyślij zapytanie” otwiera się program
+pocztowy odwiedzającego z gotową wiadomością na adres z sekcji „Kontakt”.
+Wystarczy więc uzupełnić `[twój e-mail]`.
 
 Formularz sprawdza przed wysłaniem imię, adres e-mail, treść wiadomości i zgodę
 na przetwarzanie danych.
